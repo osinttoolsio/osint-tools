@@ -1,17 +1,19 @@
 # Threat intelligence
 
-152 tools. Compare them by price, input and whether they contact the target: [Threat intelligence on OSINTtools.io](https://osinttools.io/tools/category/threat-intelligence/).
+159 tools. Compare them by price, input and whether they contact the target: [Threat intelligence on OSINTtools.io](https://osinttools.io/tools/category/threat-intelligence/).
 
 - [abuse.ch Hunting](https://hunting.abuse.ch/) · [details](https://osinttools.io/tools/abuse-ch-hunting/)
 - [AbuseIPDB](https://www.abuseipdb.com) · [details](https://osinttools.io/tools/abuseipdb/)
 - [AlienVault OTX](https://otx.alienvault.com) · [details](https://osinttools.io/tools/alienvault-otx/)
 - [ANY.RUN](https://any.run) · [details](https://osinttools.io/tools/any-run/)
 - [APTnotes](https://github.com/aptnotes/data) · [details](https://osinttools.io/tools/aptnotes/)
+- [Aqua Vulnerability Database](https://avd.aquasec.com/) · [details](https://osinttools.io/tools/aqua-vulnerability-database/)
 - [blocklist.de](https://www.blocklist.de/en/index.html) · [details](https://osinttools.io/tools/blocklist-de/)
 - [Breach House](https://breach.house/) · [details](https://osinttools.io/tools/breach-house/)
 - [Chainabuse](https://chainabuse.com/) · [details](https://osinttools.io/tools/chainabuse/)
 - [checkip](https://github.com/jreisinger/checkip) · [details](https://osinttools.io/tools/checkip-jreisinger/)
 - [CheckPhish](https://checkphish.bolster.ai/) · [details](https://osinttools.io/tools/checkphish/)
+- [CINS Score](https://cinsscore.com/) · [details](https://osinttools.io/tools/cins-score/)
 - [CIRCL hashlookup](https://hashlookup.circl.lu/) · [details](https://osinttools.io/tools/circl-hashlookup/)
 - [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [details](https://osinttools.io/tools/cisa-kev-catalog/)
 - [Cisco Talos Intelligence](https://talosintelligence.com/) · [details](https://osinttools.io/tools/cisco-talos-intelligence/)
@@ -51,6 +53,9 @@
 - [KELA](https://www.kelacyber.com/) · [details](https://osinttools.io/tools/kela/)
 - [kitphishr](https://github.com/cybercdh/kitphishr) · [details](https://osinttools.io/tools/kitphishr/)
 - [Koodous](https://koodous.com/) · [details](https://osinttools.io/tools/koodous/)
+- [LOLDrivers](https://www.loldrivers.io/) · [details](https://osinttools.io/tools/loldrivers/)
+- [LOOBins](https://www.loobins.io/) · [details](https://osinttools.io/tools/loobins/)
+- [MalAPI](https://malapi.io/) · [details](https://osinttools.io/tools/malapi/)
 - [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) · [details](https://osinttools.io/tools/malpedia/)
 - [MalShare](https://malshare.com/) · [details](https://osinttools.io/tools/malshare/)
 - [Malware Patrol](https://www.malwarepatrol.net/) · [details](https://osinttools.io/tools/malware-patrol/)
@@ -82,6 +87,7 @@
 - [OSINT Toolkit](https://github.com/dev-lu/osint_toolkit) · [details](https://osinttools.io/tools/osint-toolkit/)
 - [OSINTO](https://osinto.io/) · [details](https://osinttools.io/tools/osinto/)
 - [OSV.dev](https://osv.dev/) · [details](https://osinttools.io/tools/osv-dev/)
+- [pestudio](https://www.winitor.com/) · [details](https://osinttools.io/tools/pestudio/)
 - [PhishDestroy Destroylist](https://phishdestroy.io/) · [details](https://osinttools.io/tools/phishdestroy-destroylist/)
 - [Phishing Catcher](https://github.com/x0rz/phishing_catcher) · [details](https://osinttools.io/tools/phishing-catcher/)
 - [PhishStats](https://phishstats.info/) · [details](https://osinttools.io/tools/phishstats/)
@@ -152,6 +158,7 @@
 - [WOT (Web of Trust)](https://www.mywot.com/) · [details](https://osinttools.io/tools/web-of-trust/)
 - [YARAify](https://yaraify.abuse.ch/) · [details](https://osinttools.io/tools/yaraify/)
 - [Yeti](https://yeti-platform.io/) · [details](https://osinttools.io/tools/yeti/)
+- [Zero Day Initiative Advisories](https://www.zerodayinitiative.com/advisories/published/) · [details](https://osinttools.io/tools/zdi-advisories/)
 - [ZettelForge](https://docs.threatrecall.ai/) · [details](https://osinttools.io/tools/zettelforge/)
 - [Zulu URL Risk Analyzer](https://zulu.zscaler.com/) · [details](https://osinttools.io/tools/zscaler-zulu/)
 

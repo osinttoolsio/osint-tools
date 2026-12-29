@@ -1,6 +1,6 @@
 # Environment and wildlife
 
-40 tools. Compare them by price, input and whether they contact the target: [Environment and wildlife on OSINTtools.io](https://osinttools.io/tools/category/environment/).
+42 tools. Compare them by price, input and whether they contact the target: [Environment and wildlife on OSINTtools.io](https://osinttools.io/tools/category/environment/).
 
 - [\#WildEye](https://global.wildeye.oxpeckers.org/) · [details](https://osinttools.io/tools/wildeye/)
 - [Africa Mining Watch](https://www.africaminingwatch.org/) · [details](https://osinttools.io/tools/africa-mining-watch/)
@@ -17,11 +17,13 @@
 - [ECOSOLVE Global Monitoring System](https://www.ecosolve.eco/dashboard) · [details](https://osinttools.io/tools/ecosolve-global-monitoring-system/)
 - [EIA Global Environmental Crime Tracker](https://eia-international.org/global-environmental-crime-tracker/) · [details](https://osinttools.io/tools/eia-global-environmental-crime-tracker/)
 - [Environmental Justice Atlas](https://ejatlas.org/) · [details](https://osinttools.io/tools/environmental-justice-atlas/)
+- [EPA ECHO](https://echo.epa.gov/) · [details](https://osinttools.io/tools/epa-echo/)
 - [Global Energy Monitor](https://globalenergymonitor.org/) · [details](https://osinttools.io/tools/global-energy-monitor/)
 - [Global Flood Database](https://global-flood-database.cloudtostreet.ai/) · [details](https://osinttools.io/tools/global-flood-database/)
 - [Global Nature Watch (formerly Global Forest Watch)](https://globalnaturewatch.org/map/) · [details](https://osinttools.io/tools/global-nature-watch/)
 - [Google Earth Engine](https://earthengine.google.com/) · [details](https://osinttools.io/tools/google-earth-engine/)
 - [Google Flood Hub](https://sites.research.google/floods/) · [details](https://osinttools.io/tools/google-flood-hub/)
+- [iNaturalist](https://www.inaturalist.org/) · [details](https://osinttools.io/tools/inaturalist/)
 - [Index DataBase (IDB)](https://www.indexdatabase.de/) · [details](https://osinttools.io/tools/index-database/)
 - [Land Matrix](https://landmatrix.org/) · [details](https://osinttools.io/tools/land-matrix/)
 - [Locust Hub](https://locust-hub-hqfao.hub.arcgis.com/) · [details](https://osinttools.io/tools/locust-hub/)

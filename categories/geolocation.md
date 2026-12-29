@@ -1,6 +1,6 @@
 # Geolocation and imagery
 
-181 tools. Compare them by price, input and whether they contact the target: [Geolocation and imagery on OSINTtools.io](https://osinttools.io/tools/category/geolocation/).
+182 tools. Compare them by price, input and whether they contact the target: [Geolocation and imagery on OSINTtools.io](https://osinttools.io/tools/category/geolocation/).
 
 - [2GIS](https://2gis.com/) · [details](https://osinttools.io/tools/2gis/)
 - [360Cities](https://www.360cities.net/map) · [details](https://osinttools.io/tools/360cities/)
@@ -40,6 +40,7 @@
 - [DOPPLERGEIST](https://itsdavis.com/DOPPLERGEIST/) · [details](https://osinttools.io/tools/dopplergeist/)
 - [dopplerprint](https://github.com/Hexay/dopplerprint) · [details](https://osinttools.io/tools/dopplerprint/)
 - [Dual Maps](https://data.mashedworld.com/dualmaps/map.htm) · [details](https://osinttools.io/tools/dual-maps/)
+- [Earth Point](https://www.earthpoint.us/) · [details](https://osinttools.io/tools/earth-point/)
 - [EarthCam](https://www.earthcam.com/) · [details](https://osinttools.io/tools/earthcam/)
 - [EarthExplorer](https://earthexplorer.usgs.gov/) · [details](https://osinttools.io/tools/earthexplorer/)
 - [EarthKit](https://earthkit.app/) · [details](https://osinttools.io/tools/earthkit/)

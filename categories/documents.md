@@ -1,6 +1,6 @@
 # Documents and metadata
 
-107 tools. Compare them by price, input and whether they contact the target: [Documents and metadata on OSINTtools.io](https://osinttools.io/tools/category/documents/).
+110 tools. Compare them by price, input and whether they contact the target: [Documents and metadata on OSINTtools.io](https://osinttools.io/tools/category/documents/).
 
 - [Agent Ransack](https://www.mythicsoft.com/agentransack/) · [details](https://osinttools.io/tools/agent-ransack/)
 - [Aleph](https://github.com/alephdata/aleph) · [details](https://osinttools.io/tools/aleph/)
@@ -23,6 +23,7 @@
 - [Data.gov](https://data.gov/) · [details](https://osinttools.io/tools/data-gov/)
 - [data.gov.uk](https://www.data.gov.uk/) · [details](https://osinttools.io/tools/data-gov-uk/)
 - [dedigger](https://www.dedigger.com/) · [details](https://osinttools.io/tools/dedigger/)
+- [Dimensions](https://www.dimensions.ai/) · [details](https://osinttools.io/tools/dimensions/)
 - [Discovery (The National Archives)](https://discovery.nationalarchives.gov.uk/) · [details](https://osinttools.io/tools/uk-national-archives-discovery/)
 - [DocJax](https://docjax.com/) · [details](https://osinttools.io/tools/docjax/)
 - [Docket Alarm](https://www.docketalarm.com/) · [details](https://osinttools.io/tools/docket-alarm/)
@@ -77,6 +78,7 @@
 - [NewOCR](https://www.newocr.com/) · [details](https://osinttools.io/tools/newocr/)
 - [Open Library](https://openlibrary.org/) · [details](https://osinttools.io/tools/open-library/)
 - [Open Semantic Search](https://opensemanticsearch.org) · [details](https://osinttools.io/tools/open-semantic-search/)
+- [OpenAIRE Explore](https://explore.openaire.eu/) · [details](https://osinttools.io/tools/openaire-explore/)
 - [OpenAlex](https://openalex.org/) · [details](https://osinttools.io/tools/openalex/)
 - [PACER](https://pacer.uscourts.gov/) · [details](https://osinttools.io/tools/pacer/)
 - [PDAP Data Sources](https://pdap.io/) · [details](https://osinttools.io/tools/pdap-data-sources/)
@@ -90,6 +92,7 @@
 - [SHATTERED](https://github.com/mantisfury/ArkhamMirror) · [details](https://osinttools.io/tools/shattered-arkhammirror/)
 - [SlideShare](https://www.slideshare.net/) · [details](https://osinttools.io/tools/slideshare/)
 - [Software Heritage Archive](https://archive.softwareheritage.org) · [details](https://osinttools.io/tools/software-heritage/)
+- [SudAct](https://sudact.ru/) · [details](https://osinttools.io/tools/sudact/)
 - [Tabula](https://tabula.technology/) · [details](https://osinttools.io/tools/tabula/)
 - [The Black Vault](https://www.theblackvault.com/documentarchive/) · [details](https://osinttools.io/tools/the-black-vault/)
 - [The FBI Vault](https://vault.fbi.gov/) · [details](https://osinttools.io/tools/fbi-vault/)

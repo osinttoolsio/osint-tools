@@ -1,6 +1,6 @@
 # Companies and finance
 
-122 tools. Compare them by price, input and whether they contact the target: [Companies and finance on OSINTtools.io](https://osinttools.io/tools/category/companies/).
+123 tools. Compare them by price, input and whether they contact the target: [Companies and finance on OSINTtools.io](https://osinttools.io/tools/category/companies/).
 
 - [527 Explorer](https://projects.propublica.org/527-explorer/) · [details](https://osinttools.io/tools/527-explorer/)
 - [ABN Lookup](https://abr.business.gov.au/) · [details](https://osinttools.io/tools/abn-lookup/)
@@ -119,6 +119,7 @@
 - [Vendor History](https://vendorhistory.com/) · [details](https://osinttools.io/tools/vendor-history/)
 - [VIES VAT Number Validation](https://ec.europa.eu/taxation_customs/vies/) · [details](https://osinttools.io/tools/vies-vat-validation/)
 - [W System EU Company Registry API](https://wsystem.dev/eu-company-registry-api) · [details](https://osinttools.io/tools/wsystem-company-registry/)
+- [Who Owns What](https://whoownswhat.justfix.org/en/) · [details](https://osinttools.io/tools/who-owns-what/)
 - [WIPO Global Brand Database](https://branddb.wipo.int/) · [details](https://osinttools.io/tools/wipo-global-brand-database/)
 - [World Bank Debarred Firms](https://www.worldbank.org/en/projects-operations/procurement/debarred-firms) · [details](https://osinttools.io/tools/world-bank-debarred-firms/)
 - [World Integrated Trade Solution (WITS)](https://wits.worldbank.org/) · [details](https://osinttools.io/tools/world-bank-wits/)

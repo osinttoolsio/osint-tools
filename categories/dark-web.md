@@ -1,6 +1,6 @@
 # Dark web and breaches
 
-66 tools. Compare them by price, input and whether they contact the target: [Dark web and breaches on OSINTtools.io](https://osinttools.io/tools/category/dark-web/).
+67 tools. Compare them by price, input and whether they contact the target: [Dark web and breaches on OSINTtools.io](https://osinttools.io/tools/category/dark-web/).
 
 - [9Ghz](https://9ghz.com/) · [details](https://osinttools.io/tools/9ghz/)
 - [Ahmia](https://ahmia.fi) · [details](https://osinttools.io/tools/ahmia/)
@@ -45,6 +45,7 @@
 - [LeakRadar](https://leakradar.io/) · [details](https://osinttools.io/tools/leakradar/)
 - [LeakSearch](https://github.com/JoelGMSec/LeakSearch) · [details](https://osinttools.io/tools/leaksearch/)
 - [Lolarchiver Database Search](https://osint.lolarchiver.com/database_lookup) · [details](https://osinttools.io/tools/lolarchiver-database-search/)
+- [Lunar](https://lunarcyber.com/) · [details](https://osinttools.io/tools/lunar/)
 - [Lunar Domain Exposure API](https://docs.webz.io/docs/webz/domain-exposure-api) · [details](https://osinttools.io/tools/lunar-domain-exposure-api/)
 - [Onion Search Engine](https://onionsearchengine.com/) · [details](https://osinttools.io/tools/onion-search-engine/)
 - [onion-lookup](https://onion.ail-project.org/) · [details](https://osinttools.io/tools/onion-lookup/)

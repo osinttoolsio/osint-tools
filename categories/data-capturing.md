@@ -1,6 +1,6 @@
 # Data capturing
 
-186 tools. Compare them by price, input and whether they contact the target: [Data capturing on OSINTtools.io](https://osinttools.io/tools/category/data-capturing/).
+187 tools. Compare them by price, input and whether they contact the target: [Data capturing on OSINTtools.io](https://osinttools.io/tools/category/data-capturing/).
 
 - [Altia OSINT Investigator](https://altiaintel.com/our-products/osint-investigator/) · [details](https://osinttools.io/tools/altia-osint-investigator/)
 - [Archivarix](https://archivarix.com/) · [details](https://osinttools.io/tools/archivarix/)
@@ -29,6 +29,7 @@
 - [Breadcrumbs](https://www.breadcrumbs.app) · [details](https://osinttools.io/tools/breadcrumbs/)
 - [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) · [details](https://osinttools.io/tools/bright-data-mcp/)
 - [Browsertrix](https://webrecorder.net/browsertrix/) · [details](https://osinttools.io/tools/browsertrix/)
+- [Carbon Date](https://carbondate.cs.odu.edu/) · [details](https://osinttools.io/tools/carbon-date/)
 - [changedetection.io](https://changedetection.io/) · [details](https://osinttools.io/tools/changedetection-io/)
 - [Chronos](https://github.com/mhmdiaa/chronos) · [details](https://osinttools.io/tools/chronos-wayback/)
 - [Common Crawl](https://commoncrawl.org/) · [details](https://osinttools.io/tools/common-crawl/)

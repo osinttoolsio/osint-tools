@@ -1,6 +1,6 @@
 # OSINT tools
 
-1,959 tools for open-source intelligence, in 13 categories. The list is made from the [OSINTtools.io](https://osinttools.io/) directory, where each tool's page says what it takes, what it returns, what it costs and whether it contacts the target.
+2,000 tools for open-source intelligence, in 13 categories. The list is made from the [OSINTtools.io](https://osinttools.io/) directory, where each tool's page says what it takes, what it returns, what it costs and whether it contacts the target.
 
 Last updated: 2026-12-29
 
@@ -8,19 +8,19 @@ Last updated: 2026-12-29
 
 | Category | Tools |
 | --- | ---: |
-| [Data capturing](categories/data-capturing.md) | 186 |
-| [Threat intelligence](categories/threat-intelligence.md) | 152 |
-| [Social media intelligence](categories/social-media.md) | 246 |
-| [Geolocation and imagery](categories/geolocation.md) | 181 |
-| [Infrastructure and domains](categories/infrastructure.md) | 306 |
-| [People and identity](categories/people.md) | 225 |
-| [Dark web and breaches](categories/dark-web.md) | 66 |
-| [Documents and metadata](categories/documents.md) | 107 |
-| [Transport and tracking](categories/transport.md) | 91 |
-| [Companies and finance](categories/companies.md) | 122 |
-| [Environment and wildlife](categories/environment.md) | 40 |
+| [Data capturing](categories/data-capturing.md) | 187 |
+| [Threat intelligence](categories/threat-intelligence.md) | 159 |
+| [Social media intelligence](categories/social-media.md) | 247 |
+| [Geolocation and imagery](categories/geolocation.md) | 182 |
+| [Infrastructure and domains](categories/infrastructure.md) | 310 |
+| [People and identity](categories/people.md) | 229 |
+| [Dark web and breaches](categories/dark-web.md) | 67 |
+| [Documents and metadata](categories/documents.md) | 110 |
+| [Transport and tracking](categories/transport.md) | 96 |
+| [Companies and finance](categories/companies.md) | 123 |
+| [Environment and wildlife](categories/environment.md) | 42 |
 | [Conflict monitoring](categories/conflict.md) | 41 |
-| [Data analysis and case notes](categories/analysis.md) | 196 |
+| [Data analysis and case notes](categories/analysis.md) | 207 |
 
 ## Start from what you have
 

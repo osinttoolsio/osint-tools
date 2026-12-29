@@ -1,6 +1,6 @@
 # Infrastructure and domains
 
-306 tools. Compare them by price, input and whether they contact the target: [Infrastructure and domains on OSINTtools.io](https://osinttools.io/tools/category/infrastructure/).
+310 tools. Compare them by price, input and whether they contact the target: [Infrastructure and domains on OSINTtools.io](https://osinttools.io/tools/category/infrastructure/).
 
 - [360 Quake](https://quake.360.net/) · [details](https://osinttools.io/tools/360-quake/)
 - [AADInternals OSINT](https://osint.aadinternals.com/) · [details](https://osinttools.io/tools/aadinternals-osint/)
@@ -91,6 +91,7 @@
 - [ewhois.com](https://ewhois.com/) · [details](https://osinttools.io/tools/ewhois/)
 - [ExoneraTor](https://metrics.torproject.org/exonerator.html) · [details](https://osinttools.io/tools/exonerator/)
 - [ExpandURL](https://www.expandurl.net/) · [details](https://osinttools.io/tools/expandurl/)
+- [ExpiredDomains.net](https://www.expireddomains.net/) · [details](https://osinttools.io/tools/expireddomains-net/)
 - [EyeWitness](https://github.com/RedSiege/EyeWitness) · [details](https://osinttools.io/tools/eyewitness/)
 - [Farsight](https://farsight.click/) · [details](https://osinttools.io/tools/farsight/)
 - [Fast Google Dorks Scan](https://github.com/IvanGlinkin/Fast-Google-Dorks-Scan) · [details](https://osinttools.io/tools/fast-google-dorks-scan/)
@@ -136,6 +137,7 @@
 - [httpx](https://docs.projectdiscovery.io/tools/httpx) · [details](https://osinttools.io/tools/httpx/)
 - [Hunter.how](https://hunter.how/) · [details](https://osinttools.io/tools/hunter-how/)
 - [Hurricane Electric BGP Toolkit](https://bgp.he.net) · [details](https://osinttools.io/tools/he-bgp-toolkit/)
+- [HypeStat](https://hypestat.com/) · [details](https://osinttools.io/tools/hypestat/)
 - [IANA Root Zone Database](https://www.iana.org/domains/root/db) · [details](https://osinttools.io/tools/iana-root-zone-database/)
 - [ICANN Lookup](https://lookup.icann.org/) · [details](https://osinttools.io/tools/icann-lookup/)
 - [ICANN Registration Data Request Service](https://rdrs.icann.org/) · [details](https://osinttools.io/tools/icann-rdrs/)
@@ -152,6 +154,7 @@
 - [IP2Proxy](https://www.ip2proxy.com/) · [details](https://osinttools.io/tools/ip2proxy/)
 - [IP2WHOIS](https://www.ip2whois.com/) · [details](https://osinttools.io/tools/ip2whois/)
 - [IP99](https://ip99.com) · [details](https://osinttools.io/tools/ip99/)
+- [ipapi.is](https://ipapi.is/) · [details](https://osinttools.io/tools/ipapi-is/)
 - [ipdata](https://ipdata.co/) · [details](https://osinttools.io/tools/ipdata/)
 - [IPGeolocation.io](https://ipgeolocation.io/) · [details](https://osinttools.io/tools/ipgeolocation-io/)
 - [IPGeolocation.io MCP Server](https://github.com/IPGeolocation/ipgeolocation-io-mcp) · [details](https://osinttools.io/tools/ipgeolocation-io-mcp/)
@@ -181,6 +184,7 @@
 - [LPR Maps](https://www.lprmaps.com/) · [details](https://osinttools.io/tools/lpr-maps/)
 - [MACLookup](https://maclookup.app/) · [details](https://osinttools.io/tools/maclookup/)
 - [MACVendors.com](https://macvendors.com/) · [details](https://osinttools.io/tools/macvendors/)
+- [Majestic](https://majestic.com/) · [details](https://osinttools.io/tools/majestic/)
 - [Masscan](https://github.com/robertdavidgraham/masscan) · [details](https://osinttools.io/tools/masscan/)
 - [MaxMind GeoIP](https://www.maxmind.com/en/geoip-demo) · [details](https://osinttools.io/tools/maxmind-geoip/)
 - [mcp-dnstwist](https://github.com/w0h1v/mcp-dnstwist) · [details](https://osinttools.io/tools/mcp-dnstwist/)
