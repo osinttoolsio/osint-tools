@@ -202,7 +202,7 @@
 - [MyIPScan WHOIS / RDAP Lookup](https://myipscan.net/tools/whois-lookup) · [details](https://osinttools.io/tools/myipscan-whois-lookup/)
 - [NerdyData](https://www.nerdydata.com/) · [details](https://osinttools.io/tools/nerdydata/)
 - [NetAPI](https://netapi.com/) · [details](https://osinttools.io/tools/netapi/)
-- [Netcraft Extension](https://www.netcraft.com/apps/browser/) · [details](https://osinttools.io/tools/netcraft-extension/)
+- [Netcraft Extension](https://www.netcraft.com/resources/apps-and-extensions/browser-extension) · [details](https://osinttools.io/tools/netcraft-extension/)
 - [Netcraft Search DNS](https://searchdns.netcraft.com/) · [details](https://osinttools.io/tools/netcraft-search-dns/)
 - [Netcraft Site Report](https://sitereport.netcraft.com/) · [details](https://osinttools.io/tools/netcraft-site-report/)
 - [NetIntel MCP](https://github.com/kjgueye/netintel-mcp) · [details](https://osinttools.io/tools/netintel-mcp/)

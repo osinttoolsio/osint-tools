@@ -1,6 +1,6 @@
 # Social media intelligence
 
-247 tools. Compare them by price, input and whether they contact the target: [Social media intelligence on OSINTtools.io](https://osinttools.io/tools/category/social-media/).
+246 tools. Compare them by price, input and whether they contact the target: [Social media intelligence on OSINTtools.io](https://osinttools.io/tools/category/social-media/).
 
 - [4plebs](https://4plebs.org/) · [details](https://osinttools.io/tools/4plebs/)
 - [Adspy](https://www.adspy.sh/) · [details](https://osinttools.io/tools/adspy/)
@@ -14,7 +14,7 @@
 - [Birdy Edwards](https://github.com/jeet-ganguly/birdy-edwards) · [details](https://osinttools.io/tools/birdy-edwards/)
 - [Blackbird](https://p1ngul1n0.gitbook.io/blackbird/) · [details](https://osinttools.io/tools/blackbird/)
 - [Bluesky Atlas (jazco)](https://bsky.jazco.dev/) · [details](https://osinttools.io/tools/jazco-bluesky-atlas/)
-- [BskyFollowFinder](https://bsky-follow-finder.theo.io/) · [details](https://osinttools.io/tools/bsky-follow-finder/)
+- [Bluesky Network Analyzer](https://bsky-follow-finder.theo.io/) · [details](https://osinttools.io/tools/bsky-follow-finder/)
 - [BulkTranscripts](https://bulktranscripts.co/youtube-mcp-server) · [details](https://osinttools.io/tools/bulktranscripts/)
 - [BuzzGlobe](https://buzzglobe.com/) · [details](https://osinttools.io/tools/buzzglobe/)
 - [CB-UserHunter](https://github.com/ciberbrigada/cb-userhunter) · [details](https://osinttools.io/tools/cb-userhunter/)
@@ -54,7 +54,7 @@
 - [GraphTracks](https://www.graphtracks.com/) · [details](https://osinttools.io/tools/graphtracks/)
 - [Graphtreon](https://graphtreon.com/) · [details](https://osinttools.io/tools/graphtreon/)
 - [Hacker News API](https://github.com/HackerNews/API) · [details](https://osinttools.io/tools/hacker-news-api/)
-- [Hadzy](https://next.hadzy.com/) · [details](https://osinttools.io/tools/hadzy/)
+- [Hadzy](https://hadzy.com/) · [details](https://osinttools.io/tools/hadzy/)
 - [Helix](https://github.com/thalha-a9/helix) · [details](https://osinttools.io/tools/helix-osint/)
 - [Hippie OSINT Toolkit](https://osint.hippie.cat) · [details](https://osinttools.io/tools/hippie-osint-toolkit/)
 - [Hunt Intelligence](https://www.huntintel.io/) · [details](https://osinttools.io/tools/hunt-intelligence/)
@@ -131,7 +131,6 @@
 - [RepostView](https://repostview.com/) · [details](https://osinttools.io/tools/repostview/)
 - [Return YouTube Comment Username](https://github.com/yakisova41/return-youtube-comment-username) · [details](https://osinttools.io/tools/return-youtube-comment-username/)
 - [Reveddit](https://www.reveddit.com/) · [details](https://osinttools.io/tools/reveddit/)
-- [Rosint](https://rosint.dev/) · [details](https://osinttools.io/tools/rosint/)
 - [Scweet](https://github.com/Altimis/Scweet) · [details](https://osinttools.io/tools/scweet/)
 - [Search by Image](https://github.com/dessant/search-by-image) · [details](https://osinttools.io/tools/search-by-image/)
 - [search-t.me](https://en.search-t.me/) · [details](https://osinttools.io/tools/search-t-me/)

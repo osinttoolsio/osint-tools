@@ -81,7 +81,7 @@
 - [OpenAIRE Explore](https://explore.openaire.eu/) · [details](https://osinttools.io/tools/openaire-explore/)
 - [OpenAlex](https://openalex.org/) · [details](https://osinttools.io/tools/openalex/)
 - [PACER](https://pacer.uscourts.gov/) · [details](https://osinttools.io/tools/pacer/)
-- [PDAP Data Sources](https://pdap.io/) · [details](https://osinttools.io/tools/pdap-data-sources/)
+- [Police Data Access Point](https://pdap.io/) · [details](https://osinttools.io/tools/pdap-data-sources/)
 - [Police Records Access Project](https://clean.calmatters.org/) · [details](https://osinttools.io/tools/police-records-access-project/)
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov/) · [details](https://osinttools.io/tools/pubmed/)
 - [pywaybackup](https://github.com/bitdruid/python-wayback-machine-downloader) · [details](https://osinttools.io/tools/pywaybackup/)

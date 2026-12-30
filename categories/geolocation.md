@@ -77,7 +77,7 @@
 - [God's Eye View](https://godseyeview.ai/) · [details](https://osinttools.io/tools/gods-eye-view/)
 - [Godseye](https://godseye-x.web.app/) · [details](https://osinttools.io/tools/godseye/)
 - [Google Earth Pro](https://www.google.com/earth/about/versions/) · [details](https://osinttools.io/tools/google-earth-pro/)
-- [Google Lens](https://lens.google/) · [details](https://osinttools.io/tools/google-lens/)
+- [Google Lens](https://search.google/ways-to-search/lens/) · [details](https://osinttools.io/tools/google-lens/)
 - [Google Lens API (johnvc, unofficial)](https://apify.com/johnvc/google-lens-api) · [details](https://osinttools.io/tools/google-lens-api-johnvc/)
 - [Google Maps](https://www.google.com/maps) · [details](https://osinttools.io/tools/google-maps/)
 - [GovMap](https://www.govmap.gov.il/?lang=en) · [details](https://osinttools.io/tools/govmap/)

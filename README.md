@@ -1,8 +1,8 @@
 # OSINT tools
 
-2,000 tools for open-source intelligence, in 13 categories. The list is made from the [OSINTtools.io](https://osinttools.io/) directory, where each tool's page says what it takes, what it returns, what it costs and whether it contacts the target.
+1,999 tools for open-source intelligence, in 13 categories. The list is made from the [OSINTtools.io](https://osinttools.io/) directory, where each tool's page says what it takes, what it returns, what it costs and whether it contacts the target.
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## All tools by category
 
@@ -10,7 +10,7 @@ Last updated: 2026-12-29
 | --- | ---: |
 | [Data capturing](categories/data-capturing.md) | 187 |
 | [Threat intelligence](categories/threat-intelligence.md) | 159 |
-| [Social media intelligence](categories/social-media.md) | 247 |
+| [Social media intelligence](categories/social-media.md) | 246 |
 | [Geolocation and imagery](categories/geolocation.md) | 182 |
 | [Infrastructure and domains](categories/infrastructure.md) | 310 |
 | [People and identity](categories/people.md) | 229 |
@@ -65,7 +65,7 @@ The tools the directory's editors feature or mark as widely used.
 ### Geolocation and imagery
 
 - [Google Earth Pro](https://www.google.com/earth/about/versions/) · [details](https://osinttools.io/tools/google-earth-pro/)
-- [Google Lens](https://lens.google/) · [details](https://osinttools.io/tools/google-lens/)
+- [Google Lens](https://search.google/ways-to-search/lens/) · [details](https://osinttools.io/tools/google-lens/)
 - [SunCalc](https://www.suncalc.org/) · [details](https://osinttools.io/tools/suncalc/)
 - [TinEye](https://tineye.com/) · [details](https://osinttools.io/tools/tineye/)
 - [Yandex Images](https://yandex.com/images/) · [details](https://osinttools.io/tools/yandex-images/)
