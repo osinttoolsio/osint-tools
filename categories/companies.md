@@ -1,6 +1,6 @@
 # Companies and finance
 
-123 tools. Compare them by price, input and whether they contact the target: [Companies and finance on OSINTtools.io](https://osinttools.io/tools/category/companies/).
+124 tools. Compare them by price, input and whether they contact the target: [Companies and finance on OSINTtools.io](https://osinttools.io/tools/category/companies/).
 
 - [527 Explorer](https://projects.propublica.org/527-explorer/) · [details](https://osinttools.io/tools/527-explorer/)
 - [ABN Lookup](https://abr.business.gov.au/) · [details](https://osinttools.io/tools/abn-lookup/)
@@ -10,6 +10,7 @@
 - [AnnualReports.com](https://www.annualreports.com/) · [details](https://osinttools.io/tools/annualreports-com/)
 - [Auregistre](https://auregistre.fr/api) · [details](https://osinttools.io/tools/auregistre/)
 - [Baltic Firms](https://www.balticfirms.eu/en) · [details](https://osinttools.io/tools/baltic-firms/)
+- [Baywick](https://www.baywick.co.uk/) · [details](https://osinttools.io/tools/baywick/)
 - [Better Business Bureau](https://www.bbb.org/) · [details](https://osinttools.io/tools/better-business-bureau/)
 - [BinBase](https://www.binbase.com/) · [details](https://osinttools.io/tools/binbase/)
 - [Binlist.net](https://binlist.net/) · [details](https://osinttools.io/tools/binlist/)

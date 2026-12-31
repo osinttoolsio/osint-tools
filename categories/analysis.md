@@ -1,6 +1,6 @@
 # Data analysis and case notes
 
-207 tools. Compare them by price, input and whether they contact the target: [Data analysis and case notes on OSINTtools.io](https://osinttools.io/tools/category/analysis/).
+208 tools. Compare them by price, input and whether they contact the target: [Data analysis and case notes on OSINTtools.io](https://osinttools.io/tools/category/analysis/).
 
 - [007-TheBond](https://github.com/Deadshot0x7/007-TheBond) · [details](https://osinttools.io/tools/007-thebond/)
 - [4CAT](https://4cat.nl/) · [details](https://osinttools.io/tools/4cat/)
@@ -103,6 +103,7 @@
 - [Investigators Co-Pilot](https://github.com/assafkip/investigators-copilot) · [details](https://osinttools.io/tools/investigators-copilot/)
 - [IQDB](https://iqdb.org/) · [details](https://osinttools.io/tools/iqdb/)
 - [Is It AI?](https://isitai.com/ai-image-detector) · [details](https://osinttools.io/tools/is-it-ai/)
+- [Is This Real AI](https://isthisrealai.com/) · [details](https://osinttools.io/tools/is-this-real-ai/)
 - [iSearchFrom](https://isearchfrom.com/) · [details](https://osinttools.io/tools/isearchfrom/)
 - [isthisaigenerated.app](https://isthisaigenerated.app/site/ai-image-detector/) · [details](https://osinttools.io/tools/isthisaigenerated/)
 - [JADX](https://github.com/skylot/jadx) · [details](https://osinttools.io/tools/jadx/)

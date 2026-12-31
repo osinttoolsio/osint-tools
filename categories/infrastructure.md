@@ -1,6 +1,6 @@
 # Infrastructure and domains
 
-310 tools. Compare them by price, input and whether they contact the target: [Infrastructure and domains on OSINTtools.io](https://osinttools.io/tools/category/infrastructure/).
+312 tools. Compare them by price, input and whether they contact the target: [Infrastructure and domains on OSINTtools.io](https://osinttools.io/tools/category/infrastructure/).
 
 - [360 Quake](https://quake.360.net/) · [details](https://osinttools.io/tools/360-quake/)
 - [AADInternals OSINT](https://osint.aadinternals.com/) · [details](https://osinttools.io/tools/aadinternals-osint/)
@@ -170,6 +170,7 @@
 - [ipverse](https://github.com/ipverse) · [details](https://osinttools.io/tools/ipverse/)
 - [IPVoid](https://www.ipvoid.com/) · [details](https://osinttools.io/tools/ipvoid/)
 - [ipvolt](https://ipvolt.com/mobile-proxies) · [details](https://osinttools.io/tools/ipvolt/)
+- [IPWho.org](https://www.ipwho.org) · [details](https://osinttools.io/tools/ipwho-org/)
 - [IPWHOIS.IO](https://ipwhois.io/) · [details](https://osinttools.io/tools/ipwhois-io/)
 - [Ironfang Website Security Checker](https://ironfang.com/tools/website-security-checker) · [details](https://osinttools.io/tools/ironfang-website-security-checker/)
 - [IsLegitSite](https://www.islegitsite.com/) · [details](https://osinttools.io/tools/islegitsite/)
@@ -301,6 +302,7 @@
 - [WhatWeb](https://github.com/urbanadventurer/WhatWeb) · [details](https://osinttools.io/tools/whatweb/)
 - [WhereGoes](https://wheregoes.com/) · [details](https://osinttools.io/tools/wheregoes/)
 - [Who.is](https://who.is/) · [details](https://osinttools.io/tools/who-is/)
+- [WHOIS Forge](https://whois.osint-forge.com/) · [details](https://osinttools.io/tools/whois-forge/)
 - [WhoisFreaks](https://whoisfreaks.com/) · [details](https://osinttools.io/tools/whoisfreaks/)
 - [WhoisFreaks MCP Server](https://github.com/WhoisFreaks/whoisfreaks-mcp-server) · [details](https://osinttools.io/tools/whoisfreaks-mcp/)
 - [WhoisGenius](https://whoisgeni.us) · [details](https://osinttools.io/tools/whoisgenius/)

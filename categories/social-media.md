@@ -1,6 +1,6 @@
 # Social media intelligence
 
-246 tools. Compare them by price, input and whether they contact the target: [Social media intelligence on OSINTtools.io](https://osinttools.io/tools/category/social-media/).
+249 tools. Compare them by price, input and whether they contact the target: [Social media intelligence on OSINTtools.io](https://osinttools.io/tools/category/social-media/).
 
 - [4plebs](https://4plebs.org/) · [details](https://osinttools.io/tools/4plebs/)
 - [Adspy](https://www.adspy.sh/) · [details](https://osinttools.io/tools/adspy/)
@@ -115,8 +115,10 @@
 - [PDSls](https://pdsls.dev/) · [details](https://osinttools.io/tools/pdsls/)
 - [PeekVault](https://peekvault.com/) · [details](https://osinttools.io/tools/peekvault/)
 - [phantomstars](https://github.com/tg12/phantomstars) · [details](https://osinttools.io/tools/phantomstars/)
+- [PostRewind](https://postrewind.com/reddit) · [details](https://osinttools.io/tools/postrewind/)
 - [PreserveTube](https://preservetube.com/) · [details](https://osinttools.io/tools/preservetube/)
 - [Profile Image Intel](https://profileimageintel.com/) · [details](https://osinttools.io/tools/profile-image-intel/)
+- [ProfileTrace](https://www.profiletrace.ai/) · [details](https://osinttools.io/tools/profiletrace/)
 - [Pyktok](https://github.com/dfreelon/pyktok) · [details](https://osinttools.io/tools/pyktok/)
 - [quite a playlist](https://quiteaplaylist.com/) · [details](https://osinttools.io/tools/quite-a-playlist/)
 - [ReadGZH](https://readgzh.site) · [details](https://osinttools.io/tools/readgzh/)
@@ -216,6 +218,7 @@
 - [twscrape](https://github.com/vladkens/twscrape) · [details](https://osinttools.io/tools/twscrape/)
 - [twtData](https://twtdata.com/) · [details](https://osinttools.io/tools/twtdata/)
 - [Uniform Timezone](https://github.com/bellingcat/uniform-timezone) · [details](https://osinttools.io/tools/uniform-timezone/)
+- [Unmutely X Fake Follower Check](https://unmutely.io/x-fake-follower-check) · [details](https://osinttools.io/tools/unmutely-x-fake-follower-check/)
 - [Urlebird](https://urlebird.com/) · [details](https://osinttools.io/tools/urlebird/)
 - [URS](https://josephlai241.github.io/URS/) · [details](https://osinttools.io/tools/urs/)
 - [User Scanner](https://user-scanner.app) · [details](https://osinttools.io/tools/user-scanner/)
