@@ -1,6 +1,6 @@
 # Data capturing
 
-187 tools. Compare them by price, input and whether they contact the target: [Data capturing on OSINTtools.io](https://osinttools.io/tools/category/data-capturing/).
+188 tools. Compare them by price, input and whether they contact the target: [Data capturing on OSINTtools.io](https://osinttools.io/tools/category/data-capturing/).
 
 - [Altia OSINT Investigator](https://altiaintel.com/our-products/osint-investigator/) · [details](https://osinttools.io/tools/altia-osint-investigator/)
 - [Archivarix](https://archivarix.com/) · [details](https://osinttools.io/tools/archivarix/)
@@ -91,6 +91,7 @@
 - [OSINT Framework](https://osintframework.com) · [details](https://osinttools.io/tools/osint-framework/)
 - [OSINT-SPY](https://github.com/SharadKumar97/OSINT-SPY) · [details](https://osinttools.io/tools/osint-spy/)
 - [OSINTBuddy](https://github.com/jerlendds/osintbuddy) · [details](https://osinttools.io/tools/osintbuddy/) · archived
+- [OSINTtools companion](https://chromewebstore.google.com/detail/fpjbkojgnkihbclkipeolmlookgpngcb) · [details](https://osinttools.io/tools/osinttools-companion/)
 - [OSIRT iii](https://www.osirt.co.uk/) · [details](https://osinttools.io/tools/osirt/)
 - [otinstaller](https://otinstaller.com) · [details](https://osinttools.io/tools/otinstaller/)
 - [OWASP Maryam](https://github.com/saeeddhqan/Maryam) · [details](https://osinttools.io/tools/owasp-maryam/) · archived

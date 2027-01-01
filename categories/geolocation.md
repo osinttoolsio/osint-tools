@@ -1,6 +1,6 @@
 # Geolocation and imagery
 
-182 tools. Compare them by price, input and whether they contact the target: [Geolocation and imagery on OSINTtools.io](https://osinttools.io/tools/category/geolocation/).
+183 tools. Compare them by price, input and whether they contact the target: [Geolocation and imagery on OSINTtools.io](https://osinttools.io/tools/category/geolocation/).
 
 - [2GIS](https://2gis.com/) · [details](https://osinttools.io/tools/2gis/)
 - [360Cities](https://www.360cities.net/map) · [details](https://osinttools.io/tools/360cities/)
@@ -167,6 +167,7 @@
 - [Unwired Labs LocationAPI](https://unwiredlabs.com/) · [details](https://osinttools.io/tools/unwired-labs/)
 - [Vantor Discover (Maxar)](https://discover.maxar.com/) · [details](https://osinttools.io/tools/vantor-discover/)
 - [VisualOrigins Detector](https://visualorigins.digitaldigging.org/) · [details](https://osinttools.io/tools/visual-origins/)
+- [VOYGR](https://voygr.tech/) · [details](https://osinttools.io/tools/voygr/)
 - [Watched](https://www.watched.earth/) · [details](https://osinttools.io/tools/watched-earth/)
 - [Weather2Geo](https://elliott.diy/projects/weather2geo/) · [details](https://osinttools.io/tools/weather2geo/)
 - [Webcam Galore](https://www.webcamgalore.com/) · [details](https://osinttools.io/tools/webcam-galore/)

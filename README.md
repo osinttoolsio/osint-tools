@@ -1,20 +1,20 @@
 # OSINT tools
 
-2,006 tools for open-source intelligence, in 13 categories. The list is made from the [OSINTtools.io](https://osinttools.io/) directory, where each tool's page says what it takes, what it returns, what it costs and whether it contacts the target.
+2,009 tools for open-source intelligence, in 13 categories. The list is made from the [OSINTtools.io](https://osinttools.io/) directory, where each tool's page says what it takes, what it returns, what it costs and whether it contacts the target.
 
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## All tools by category
 
 | Category | Tools |
 | --- | ---: |
-| [Data capturing](categories/data-capturing.md) | 187 |
+| [Data capturing](categories/data-capturing.md) | 188 |
 | [Threat intelligence](categories/threat-intelligence.md) | 159 |
 | [Social media intelligence](categories/social-media.md) | 249 |
-| [Geolocation and imagery](categories/geolocation.md) | 182 |
+| [Geolocation and imagery](categories/geolocation.md) | 183 |
 | [Infrastructure and domains](categories/infrastructure.md) | 312 |
 | [People and identity](categories/people.md) | 229 |
-| [Dark web and breaches](categories/dark-web.md) | 67 |
+| [Dark web and breaches](categories/dark-web.md) | 68 |
 | [Documents and metadata](categories/documents.md) | 110 |
 | [Transport and tracking](categories/transport.md) | 96 |
 | [Companies and finance](categories/companies.md) | 124 |
@@ -32,6 +32,8 @@ Last updated: 2026-12-31
 - [Image](https://osinttools.io/tools/input/image/)
 - [Name](https://osinttools.io/tools/input/name/)
 - [Crypto wallet](https://osinttools.io/tools/input/crypto/)
+
+On a web page, [OSINTtools companion](https://github.com/osinttoolsio/osinttools-companion), our free browser extension, lists the tools for the lead you select.
 
 ## Widely used tools
 
@@ -114,7 +116,7 @@ Files here are generated, so a pull request would be overwritten. [Submit a tool
 
 ## About this list
 
-- OSINTverse runs OSINTtools.io and makes some of the listed tools: SearchIn, GraphIn, OSINTverse MCP, otinstaller and Spiderfootplus. How tools are chosen: [curation policy](https://osinttools.io/curation-policy/).
+- OSINTverse runs OSINTtools.io and makes some of the listed tools: SearchIn, GraphIn, OSINTverse MCP, otinstaller, Spiderfootplus and OSINTtools companion (its browser extension). How tools are chosen: [curation policy](https://osinttools.io/curation-policy/).
 - "Archived" means the project's GitHub repository is read-only.
 - Telegram lookup bots are in the directory but not in this list.
 - Use these tools lawfully. Laws on looking up people differ by country.

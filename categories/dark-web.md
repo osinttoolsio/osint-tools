@@ -1,6 +1,6 @@
 # Dark web and breaches
 
-67 tools. Compare them by price, input and whether they contact the target: [Dark web and breaches on OSINTtools.io](https://osinttools.io/tools/category/dark-web/).
+68 tools. Compare them by price, input and whether they contact the target: [Dark web and breaches on OSINTtools.io](https://osinttools.io/tools/category/dark-web/).
 
 - [9Ghz](https://9ghz.com/) · [details](https://osinttools.io/tools/9ghz/)
 - [Ahmia](https://ahmia.fi) · [details](https://osinttools.io/tools/ahmia/)
@@ -15,6 +15,7 @@
 - [DarkFox](https://github.com/aryanguenthner/darkfox) · [details](https://osinttools.io/tools/darkfox/)
 - [Darknet Market Archives](https://gwern.net/dnm-archive) · [details](https://osinttools.io/tools/dnm-archives/)
 - [darknet-mcp-server](https://github.com/badchars/darknet-mcp-server) · [details](https://osinttools.io/tools/darknet-mcp-server/)
+- [DarknetSearch Dark Web Exposure Check](https://darknetsearch.com/free-tools) · [details](https://osinttools.io/tools/darknetsearch-dark-web-exposure-check/)
 - [DarkNyx](https://darknyx.com/) · [details](https://osinttools.io/tools/darknyx/)
 - [DarkOwl](https://www.darkowl.com/) · [details](https://osinttools.io/tools/darkowl/)
 - [DarkSearch.xyz](https://www.darksearch.xyz/) · [details](https://osinttools.io/tools/darksearch-xyz/)
